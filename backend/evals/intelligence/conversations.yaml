@@ -1,7 +1,7 @@
 # Labelled conversations for evaluating the transaction intelligence engine.
 #
 # These conversations are synthetic: written and labelled by hand for this evaluation, not taken from real
-# customers. Labels state what a careful person would record, following the rules in CLAUDE.md §5.
+# customers. Labels state what a careful person would record, following the rules in docs/PRODUCT_SPEC.md §5.
 #
 # expect keys (all optional, and only the keys present are scored):
 #   contains_transaction  false when the chat holds no transaction (default true)
