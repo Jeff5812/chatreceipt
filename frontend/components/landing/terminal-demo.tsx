@@ -12,7 +12,7 @@ interface Event {
   tone: Tone;
 }
 
-// The example from docs/PRODUCT_SPEC.md: the first price isn't the agreement, and a promise to pay isn't a payment.
+// The first price isn't the agreement, and a promise to pay isn't a payment.
 const EVENTS: Event[] = [
   { time: "10:36", who: "seller", text: "The bag is ₦25,000.", tag: "asking price", tone: "muted" },
   { time: "10:39", who: "buyer", text: "Can you do ₦22,000?", tag: "offer · not accepted", tone: "muted" },
