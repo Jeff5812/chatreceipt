@@ -1,7 +1,7 @@
 # Extraction evaluation set
 
 Synthetic chat screenshots with known outcomes, used to measure how well extraction follows the
-rules in CLAUDE.md §5 (agreement detection, payment detection, ambiguity, source integrity).
+rules in docs/PRODUCT_SPEC.md §5 (agreement detection, payment detection, ambiguity, source integrity).
 
 | Case | What it checks |
 | --- | --- |

@@ -1,4 +1,4 @@
-"""ChatReceipt's own rules for what was agreed and paid (CLAUDE.md §5, spec §6.2-6.4, §7.3)."""
+"""ChatReceipt's own rules for what was agreed and paid (docs/PRODUCT_SPEC.md §5, spec §6.2-6.4, §7.3)."""
 
 from __future__ import annotations
 
