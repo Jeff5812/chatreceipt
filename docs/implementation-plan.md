@@ -35,7 +35,7 @@ Decisions:
 
 ```text
 chatreceipt/
-  PRODUCT_SPEC.md, README.md
+  README.md
   docs/                      specs and this plan
   backend/
     app/
@@ -76,13 +76,12 @@ chatreceipt/
   extracted field. Provider failures, timeouts and malformed responses show a plain-language error
   and offer manual entry.
 - All arithmetic runs in the backend with `Decimal` and per-currency precision. Invalid values
-  block export, and the PRODUCT_SPEC.md §14 calculation cases are covered by tests.
+  block export, and the calculation cases are covered by tests.
 - Every field is editable; items, discounts and fees can be added and removed. The form shows
   which values came from the chat, which were edited and which were added. Totals update live
   from the backend.
 - The preview uses the same template as the PDF and PNG exports. Documents state that payments
   are recorded from the conversation, not verified.
-- The landing page follows PRODUCT_SPEC.md §9.
 - Layouts work at 375 px wide with no horizontal scrolling.
 - Backend tests, TypeScript type-check and the production build all run and pass.
 
@@ -91,7 +90,7 @@ chatreceipt/
 - Real extraction has been verified end to end with Gemini (`gemini-3.5-flash`, free tier). The
   Claude provider is covered by tests but hasn't run against the live API, because no Anthropic key
   is configured.
-- Accuracy is measured with `backend/evals`: ten synthetic cases covering the PRODUCT_SPEC.md §5 rules. It
+- Accuracy is measured with `backend/evals`: ten synthetic cases covering the extraction rules in ai-extraction-spec.md. It
   is a start, not a benchmark; real screenshots (dark mode, overlapping crops, voice notes, images)
   should be added.
 - Gemini's free tier has low request limits; a production deployment needs a paid plan for either

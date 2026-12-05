@@ -7,7 +7,7 @@ Each entry gives the decision, why, and what it costs. Newest considerations are
 **1. The AI interprets; ChatReceipt's code decides.** The model reports events (offers, acceptances,
 payment claims…) with the messages they come from. Deterministic rules resolve the agreed price,
 quantities, payment status and totals, and the model's own "agreed" reading is only a cross-check.
-*Why:* PRODUCT_SPEC.md §5 forbids relying on AI arithmetic or silently choosing an interpretation; events can be
+*Why:* the extraction rules in ai-extraction-spec.md forbid relying on AI arithmetic or silently choosing an interpretation; events can be
 checked against the text. *Cost:* more rules to maintain, and a misread event still produces a wrong
 reading, which the field states and review flags must catch.
 
