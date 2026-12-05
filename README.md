@@ -6,10 +6,10 @@ is still owed. Upload screenshots, review what ChatReceipt finds, and download a
 - `frontend/`: Next.js app (landing page and the `/create` workflow)
 - `backend/`: FastAPI service (upload checks, AI extraction, calculations, documents, WhatsApp, the
   transaction engine and its `/api/v1` API)
-- `docs/`: product and technical specs; start with `CLAUDE.md` and `docs/implementation-plan.md`
-- [ARCHITECTURE.md](ARCHITECTURE.md), [API_DOCUMENTATION.md](API_DOCUMENTATION.md),
-  [TECHNICAL_DECISIONS.md](TECHNICAL_DECISIONS.md), [EDGE_CASES.md](EDGE_CASES.md),
-  [TESTING.md](TESTING.md) and [ENGINEERING_PROGRESS.md](ENGINEERING_PROGRESS.md)
+- `docs/`: product and technical specs; start with `docs/implementation-plan.md`
+- [ARCHITECTURE.md](docs/ARCHITECTURE.md), [API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md),
+  [TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md), [EDGE_CASES.md](docs/EDGE_CASES.md),
+  [TESTING.md](docs/TESTING.md) and [ENGINEERING_PROGRESS.md](docs/ENGINEERING_PROGRESS.md)
 
 ## Requirements
 
@@ -64,7 +64,7 @@ Extraction accuracy is measured separately against the real AI provider (it uses
 cd backend
 python -m evals.render    # draw the synthetic chat screenshots
 python -m evals.run       # score every case; see backend/evals/README.md
-python -m evals.run_intelligence --split dev --model gemini-3.5-flash-lite   # the engine; see TESTING.md
+python -m evals.run_intelligence --split dev --model gemini-3.5-flash-lite   # the engine; see docs/TESTING.md
 ```
 
 ## Deploying

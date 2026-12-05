@@ -27,3 +27,9 @@ backend/var/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Local AI tooling and old drafts (kept on this PC, not in the repo)
+CLAUDE.md
+.mcp.json
+archive/
+docs/master-build-prompt.md
