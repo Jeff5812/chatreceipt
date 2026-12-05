@@ -144,5 +144,5 @@ token-protected `/api/metrics` with counters and timings.
 | `backend/evals` | Evaluations against the real AI provider |
 | `backend/scripts` | WhatsApp simulator, API session tool |
 
-Deployment on free plans is described in [docs/deployment.md](docs/deployment.md); the reasons behind
+Deployment on free plans is described in [docs/deployment.md](deployment.md); the reasons behind
 the main choices are in [TECHNICAL_DECISIONS.md](TECHNICAL_DECISIONS.md).

@@ -19,7 +19,7 @@ A phase counts as complete only when it works and its tests pass.
 | 10 | API security and authorisation | Complete | Bearer sessions, tenant isolation in the database, upload and injection defences; operator session tool and proxy-safe rate limits added 2026-11-19 |
 | 11 | Testing and AI evaluation | Complete | 119 labelled conversations, fixed split, runner, scoring and reports; development and held-out runs on 2026-11-19 ([TESTING.md](TESTING.md)) |
 | 12 | Observability and performance | Complete, no load test | Structured events, request IDs, health and readiness, private metrics. No load testing was done |
-| 13 | Deployment and documentation | Deployed, two items open | Live since 2026-11-20 on free plans ([docs/deployment.md](docs/deployment.md)). The demonstration script and seed data are still to do |
+| 13 | Deployment and documentation | Deployed, two items open | Live since 2026-11-20 on free plans ([docs/deployment.md](deployment.md)). The demonstration script and seed data are still to do |
 
 ## Done on 2026-11-21
 
@@ -135,7 +135,7 @@ intelligence", and finished after that session ran out of usage part-way through
   - Held out, run once: 57 of 77 fully correct, 95% of checks.
 - **Production readiness:**
   - Rate limits behind a proxy can no longer be dodged with a forged `X-Forwarded-For`.
-  - `backend/Dockerfile`, `render.yaml` and [docs/deployment.md](docs/deployment.md) cover free hosting on Vercel and Render.
+  - `backend/Dockerfile`, `render.yaml` and [docs/deployment.md](deployment.md) cover free hosting on Vercel and Render.
   - `.env.example` now lists the engine settings.
   - `scripts/api_session.py` creates API accounts and sessions.
 - **WhatsApp profile:** picture, about line, description, category, welcome message, first-chat suggestions and the "/" command menu, from `app/whatsapp/profile.py` via `scripts/whatsapp_profile.py`.

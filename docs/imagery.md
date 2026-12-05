@@ -75,8 +75,8 @@ and adds empty scroll.
 ## The archived photographs and 3D renders
 
 From 11 to 17 November 2026 the landing page used AI-generated photographs (hands holding a phone, an order
-being packed) and 3D clay objects. They are kept, unused, in
-`archive/2026-11-18-editorial-design/assets/imagery/`, with the components that showed them.
+being packed) and 3D clay objects. They are kept, unused, outside this repository,
+with the components that showed them.
 
 All of them were generated with FLUX.1 schnell (Apache 2.0) through AI Horde, a free volunteer-run service, used
 anonymously. The prompts are in `tools/imagery/prompts/`, and `tools/imagery/` still has the scripts

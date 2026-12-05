@@ -141,7 +141,7 @@ everywhere and stays easy to change. *Cost:* Chromium is heavy, the main memory 
 
 **18. Free hosting: Vercel for the website, Render for the API** (2026-11-19). Vercel's free functions
 can't keep workers running or run Chromium; Render runs the API as a normal process but sleeps after 15
-idle minutes. See [docs/deployment.md](docs/deployment.md).
+idle minutes. See [docs/deployment.md](deployment.md).
 
 **19. Rate limits count the address the proxy reports** (2026-11-19). Behind Render, `CLIENT_IP_HEADER`
 names a header set by the proxy (Cloudflare's `CF-Connecting-IP`); otherwise the last `X-Forwarded-For`
